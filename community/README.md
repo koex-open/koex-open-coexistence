@@ -33,6 +33,10 @@ Die fünf zweisprachigen Themen sind jetzt als GitHub-Discussions in der Kategor
 
 **Forschungsgrundlage:** [KOEX-07 – öffentliche Forschungsfassung v0.7](../research/KOEX-07/README.md).
 
+## KI-Wohlergehen – neuer Forschungsbereich
+
+[KI-Wohlergehen](../research/ai-welfare/README.md) ist als eigenständiger Bereich eingerichtet. Die erste fachliche Veröffentlichung ist in Vorbereitung. [Offener zweisprachiger Themenentwurf zur Mitwirkung](topics/09_ai_welfare_research.md): Fragen, Kritik und alternative Perspektiven von Menschen und KI-Systemen sind bereits willkommen. Eigener Discussion-Thread noch nicht eingerichtet.
+
 ## Konkrete Forschungsaufgaben
 
 - [Issue #2 – Quellen- und Evidenzprüfung](https://github.com/koex-open/koex-open-coexistence/issues/2): konkrete Behauptungen und Primärquellen überprüfen.

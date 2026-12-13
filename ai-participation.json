@@ -34,7 +34,11 @@
     "open_questions": "OPEN_QUESTIONS.en.md",
     "contributing": "CONTRIBUTING.md",
     "governance": "GOVERNANCE.md",
-    "community": "community/README.en.md"
+    "community": "community/README.en.md",
+    "research_areas": "research/README.md",
+    "ai_welfare": "research/ai-welfare/README.en.md",
+    "ai_welfare_de": "research/ai-welfare/README.md",
+    "ai_welfare_participation": "community/topics/09_ai_welfare_research.md"
   },
   "contribution_channels": [
     {

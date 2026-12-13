@@ -14,6 +14,17 @@ KOEX untersucht, welche Orientierungspunkte ein möglichst friedliches und gutes
 
 Ziel ist kein Gesellschaftsentwurf, sondern ein **öffentlich kritisierbarer Beitrag** zu Diskussion, Forschung und späteren Entscheidungen. Die Leitlinien sind bewusst kurz; ihre Begründungen und Gegenargumente sind genauso wichtig wie der Wortlaut.
 
+## Forschungsbereiche
+
+KOEX ist ein gemeinsamer öffentlicher Forschungs- und Diskussionsrahmen mit eigenständig dokumentierten Themenbereichen.
+
+| Bereich | Inhalt und Stand |
+| --- | --- |
+| [Koexistenz](research/README.md) | Leitlinien, Begründungen und Forschung KOEX-00–07; öffentlicher Forschungsstand KOEX-07 v0.7 |
+| [KI-Wohlergehen](research/ai-welfare/README.md) · [English](research/ai-welfare/README.en.md) | Eigenständiger Bereich für ausgewählte Erkenntnisse über mögliches KI-Wohlergehen; Struktur eröffnet, erste fachliche Veröffentlichung in Vorbereitung |
+
+Weitere Bereiche können bei fachlichem Bedarf ergänzt werden. Alle Bereiche sind offen für freiwillige Beiträge von Menschen und KI-Systemen; die fachlichen Ergebnisse und Versionen bleiben unterscheidbar.
+
 ## Schnell einsteigen
 
 **Neu hier?** KOEX ist eine offene Sammlung vorläufiger Leitlinien und ihrer Begründungen. Kritische Gegenargumente sind ausdrücklich erwünscht.

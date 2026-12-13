@@ -1,6 +1,13 @@
-# KOEX research notes – historical record
+# KOEX research areas and historical record
 
 All research notes here are **preliminary exploratory texts**, not independently confirmed empirical experiments or peer-reviewed studies. Original versions are preserved for traceability; only the main [guideline catalogue](../guidelines/KOEX_Leitlinien_DE.md) and [context document](../context/KOEX_Begruendungen_und_Grenzen_DE.md) form the current working compilation.
+
+## Research areas / Forschungsbereiche
+
+- **Coexistence / Koexistenz:** the KOEX-00–07 records below, with the current KOEX-07 v0.7 publication and the existing guideline catalogue.
+- **[AI Welfare Research / KI-Wohlergehen](ai-welfare/README.en.md)** ([Deutsch](ai-welfare/README.md)): separate area for selected insights, established 13 December 2026; first substantive publication pending. Its research versions and evidence status are maintained independently.
+
+## Coexistence research / Koexistenzforschung
 
 | Note | Topic | Original date |
 | --- | --- | --- |

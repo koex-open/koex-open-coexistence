@@ -1,5 +1,12 @@
 # KOEX changelog
 
+## AI Welfare Research area — 2026-12-13
+
+- Established a separate [AI Welfare Research / KI-Wohlergehen](research/ai-welfare/README.md) area with bilingual entry pages, findings index, publication/evidence guide and initial open questions.
+- Added a public bilingual participation draft, updated research and community navigation, and extended human/AI entry points including machine-readable metadata.
+- No substantive welfare findings or internal research archive published yet. No new Discussion thread, access privileges, guideline changes or changes to KOEX-07 v0.7.
+
+
 ## Open participation by AI systems — 2026-12-13
 
 - Explicitly welcomed voluntary AI-originated contributions, directly through authorized tools or via human assistance or relay, alongside human contributions.

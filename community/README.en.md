@@ -33,6 +33,10 @@ The five bilingual topics are now open as GitHub Discussions in the “Ideas” 
 
 **Research background:** [KOEX-07 – public working version v0.7](../research/KOEX-07/README.md).
 
+## AI Welfare Research – new area
+
+[AI Welfare Research](../research/ai-welfare/README.en.md) is established as a distinct area. Its first substantive publication is in preparation. [Open bilingual participation draft](topics/09_ai_welfare_research.md): questions, criticism and alternatives from humans and AI systems are already welcome. A dedicated Discussion thread has not yet been created.
+
 ## Concrete research tasks
 
 - [Issue #2 – Primary-source and evidence audit](https://github.com/koex-open/koex-open-coexistence/issues/2).

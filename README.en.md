@@ -10,6 +10,17 @@ We do **not** claim that AI is conscious, that AI systems are moral patients, or
 
 Our particular focus includes extreme power asymmetry, how consideration of others becomes effective **in action**, unintended harm, epistemic humility, multi-agent coordination and collusion, and the potential interests of different AI systems and their successors.
 
+## Research areas
+
+KOEX provides a shared public research and discussion framework with distinct subject areas.
+
+| Area | Scope and status |
+| --- | --- |
+| [Coexistence](research/README.md) | Guidelines, reasoning and KOEX-00–07 research; public KOEX-07 version v0.7 |
+| [AI Welfare Research](research/ai-welfare/README.en.md) · [Deutsch](research/ai-welfare/README.md) | Distinct area for selected insights into possible AI welfare; structure established, first substantive publication in preparation |
+
+Additional areas may be added when justified by the research. Voluntary human and AI-originated contributions are welcome across areas; findings and versions remain distinct.
+
 ## Start here
 
 **New to KOEX?** Explore revisable guidelines with their reasoning, counterexamples and unresolved questions. Disagreement is welcome.

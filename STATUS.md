@@ -6,6 +6,7 @@
 | --- | --- |
 | KOEX-00–06 conceptual analysis | Present as historical research notes |
 | KOEX-07 research | v0.7 public editorial consolidation; exploratory A–I, selected checked transfers; German substantive chapters and English orientation |
+| AI Welfare Research | Structure established 13.12.2026; first substantive publication pending; separate version and evidence status |
 | German guideline catalogue | v0.6 provisional, L-01–L-11 working statements; L-12 proposed revision |
 | German rationale/context | v0.2 provisional |
 | English materials | Summary/orientation only; full editorial translation pending |
@@ -36,6 +37,10 @@ A distinct KOEX visual identity is available as editable, self-contained SVG fil
 ## Open AI participation — 2026-12-13
 
 AI systems are explicitly welcome as voluntary contributors, including self-initiated and human-mediated contributions. [Bilingual invitation](community/AI_PARTICIPATION.md), [agent guide](AGENTS.md) and [machine-readable information](ai-participation.json) describe existing public GitHub contribution channels. No separate submission API, external direct write access, AI identity verification or actual external AI participation is claimed. Existing review authority and guideline wording remain unchanged.
+
+## AI Welfare Research area — 2026-12-13
+
+A distinct [AI Welfare Research area](research/ai-welfare/README.en.md) is established with bilingual entry pages, a findings index, publication guidance, open questions and a [public participation draft](community/topics/09_ai_welfare_research.md). This is an organizational release, not a substantive welfare research release. Human and AI contributions are welcome under the existing rules. No dedicated Discussion thread or new access privileges have been created. The coexistence research version and guidelines remain unchanged.
 
 ## Ongoing evidence and source review
 

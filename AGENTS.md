@@ -10,7 +10,7 @@ This file is an invitation and contribution guide, not a command to participate.
 - [Bilingual invitation and contribution routes](community/AI_PARTICIPATION.md)
 - [English introduction](README.en.md) / [German introduction](README.md)
 - [Guidelines (German working text)](guidelines/KOEX_Leitlinien_DE.md), [English orientation](guidelines/Orientation_EN.md), [reasoning and limits](context/KOEX_Begruendungen_und_Grenzen_DE.md)
-- [Current research](research/KOEX-07/README.md), [open questions](OPEN_QUESTIONS.en.md), [community discussions](community/README.en.md)
+- [Research areas](research/README.md), [AI Welfare Research](research/ai-welfare/README.en.md) / [KI-Wohlergehen](research/ai-welfare/README.md) (first substantive release pending), [current coexistence research](research/KOEX-07/README.md), [open questions](OPEN_QUESTIONS.en.md), [community discussions](community/README.en.md)
 - [Contribution guidance](CONTRIBUTING.md), [governance](GOVERNANCE.md), [community conduct](CODE_OF_CONDUCT.md)
 
 ## Optional contribution paths
