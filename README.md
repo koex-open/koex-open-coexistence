@@ -21,7 +21,7 @@ KOEX ist ein gemeinsamer öffentlicher Forschungs- und Diskussionsrahmen mit eig
 | Bereich | Inhalt und Stand |
 | --- | --- |
 | [Koexistenz](research/README.md) | Leitlinien, Begründungen und Forschung KOEX-00–07; öffentlicher Forschungsstand KOEX-07 v0.7 |
-| [KI-Wohlergehen](research/ai-welfare/README.md) · [English](research/ai-welfare/README.en.md) | Eigenständiger Bereich für ausgewählte Erkenntnisse über mögliches KI-Wohlergehen; Struktur eröffnet, erste fachliche Veröffentlichung in Vorbereitung |
+| [KI-Wohlergehen](research/ai-welfare/README.md) · [English](research/ai-welfare/README.en.md) | Eigenständiger Bereich für ausgewählte Erkenntnisse über mögliches KI-Wohlergehen; Erstveröffentlichung AW-PUB v0.1.0 am 13.12.2026 mit acht Beiträgen |
 | [Menschliches Wohlergehen](research/human-welfare/README.md) · [English](research/human-welfare/README.en.md) | Eigenbelange von Menschen im Umgang gegenwärtiger und möglicher zukünftiger KI-Systeme mit Menschen; Struktur eröffnet, erste fachliche Veröffentlichung in Vorbereitung |
 
 Die beiden Wohlergehensbereiche sind strukturell gleichwertig, ohne identische Bedürfnisse oder eine feste moralische Gewichtung vorauszusetzen. Weitere Betroffene können unabhängig von Herkunft oder Intelligenz Gegenstand der Forschung werden; ein abschließender Oberbegriff bleibt offen.

@@ -5,7 +5,7 @@ All research notes here are **preliminary exploratory texts**, not independently
 ## Research areas / Forschungsbereiche
 
 - **Coexistence / Koexistenz:** the KOEX-00–07 records below, with the current KOEX-07 v0.7 publication and the existing guideline catalogue.
-- **[AI Welfare Research / KI-Wohlergehen](ai-welfare/README.en.md)** ([Deutsch](ai-welfare/README.md)): separate area for selected insights, established 13 December 2026; first substantive publication pending. Its research versions and evidence status are maintained independently.
+- **[AI Welfare Research / KI-Wohlergehen](ai-welfare/README.en.md)** ([Deutsch](ai-welfare/README.md)): separate area for selected insights, first substantive release AW-PUB v0.1.0 (eight papers), 13 December 2026. Its research versions and evidence status are maintained independently.
 
 - **[Human Welfare Research / Menschliches Wohlergehen](human-welfare/README.en.md)** ([Deutsch](human-welfare/README.md)): counterpart to AI Welfare Research, focusing on human interests in AI decisions and actions. Established 13 December 2026; first substantive publication pending; separate version and evidence status.
 

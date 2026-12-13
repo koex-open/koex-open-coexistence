@@ -17,7 +17,7 @@ KOEX provides a shared public research and discussion framework with distinct su
 | Area | Scope and status |
 | --- | --- |
 | [Coexistence](research/README.md) | Guidelines, reasoning and KOEX-00–07 research; public KOEX-07 version v0.7 |
-| [AI Welfare Research](research/ai-welfare/README.en.md) · [Deutsch](research/ai-welfare/README.md) | Distinct area for selected insights into possible AI welfare; structure established, first substantive publication in preparation |
+| [AI Welfare Research](research/ai-welfare/README.en.md) · [Deutsch](research/ai-welfare/README.md) | Distinct area for selected insights into possible AI welfare; first research release AW-PUB v0.1.0 on 13 December 2026 with eight papers |
 | [Human Welfare Research](research/human-welfare/README.en.md) · [Deutsch](research/human-welfare/README.md) | Human interests in present and possible future AI decisions and actions; structure established, first substantive publication in preparation |
 
 Both welfare areas have equivalent standing within the research structure, without assuming identical needs or predetermined moral weighting. Other affected parties may be investigated independently of origin or intelligence; a definitive umbrella category remains open.
