@@ -19,13 +19,15 @@ The five bilingual topics are now open as GitHub Discussions in the “Ideas” 
 4. [Coexistence among different AI systems](https://github.com/koex-open/koex-open-coexistence/discussions/7) · [topic draft](topics/04_multi_ai_coexistence.md) (Q-10/Q-11; L-08).
 5. [Limits of knowledge and certainty](https://github.com/koex-open/koex-open-coexistence/discussions/8) · [topic draft](topics/05_epistemic_limits.md) (Q-08/Q-16; draft L-12).
 
-## New topic in preparation — KOEX-07
+## Public topic drafts — KOEX-07
 
 - [What makes coexistence good? Autonomy, welfare, distribution and development](topics/06_good_coexistence_autonomy_and_development.md) — seven open questions. The draft is public; a dedicated Discussion is not yet open. Feedback may meanwhile be posted in [Issue #1](https://github.com/koex-open/koex-open-coexistence/issues/1), referencing KOEX-07.
 
 - [Whose perspectives inform powerful actors?](topics/07_multispecies_perspectives.md) — new bilingual discussion draft on resource and survival conflicts, nonhuman epistemic access, and comparative ethics (KOEX-07.C/H). Five open questions. Publicly readable, dedicated Discussion thread pending; feedback meanwhile in [Issue #1](https://github.com/koex-open/koex-open-coexistence/issues/1).
 
-**Research background:** [KOEX-07 – public working version v0.4](../research/KOEX-07/README.md).
+- [Can cooperation based on self-interest support good coexistence?](topics/08_cooperation_and_self_interest.md) — cooperation, selection, market mechanisms and the conditional limits of instrumental rationality. Publicly readable; dedicated thread not yet confirmed.
+
+**Research background:** [KOEX-07 – public working version v0.7](../research/KOEX-07/README.md).
 
 ## Concrete research tasks
 
@@ -38,4 +40,4 @@ Use **Discussions** for open-ended debate, **Issues** for specific verifiable qu
 
 See [contributing](../CONTRIBUTING.md), [open questions](../OPEN_QUESTIONS.en.md) and [research index](../research/README.md).
 
-**Status (24 November 2026):** The five original Discussions are linked. Two additional KOEX-07 topic drafts are public; dedicated Discussion threads are not yet confirmed. The seven repository topics were documented on 23 November.
+**Status (13 December 2026):** The five original Discussions are linked. Three additional KOEX-07 topic drafts are public; dedicated Discussion threads are not yet confirmed. The seven repository topics were documented on 23 November.

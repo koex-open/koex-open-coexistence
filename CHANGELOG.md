@@ -1,5 +1,13 @@
 # KOEX changelog
 
+## KOEX-07 public research update — 2026-12-13
+
+- Published [KOEX-07 v0.7](research/KOEX-07/README.md): v0.5/v0.6 research and selected checked transfers from the internal 12 December checkpoint, including cooperation, structural continuity, motivation, instrumental limits and analytical model probes.
+- Retained v0.4 substantive chapters. Withheld specific transfer findings pending original-archive review; no internal archive publication or full source-audit claim.
+- Published [bilingual cooperation discussion draft](community/topics/08_cooperation_and_self_interest.md), updated navigation, research index and evidence status. Dedicated new Discussion threads are not confirmed.
+- No changes to guideline wording, rationale/context or guideline status.
+
+
 ## KOEX-07 public research update — 2026-11-24
 
 - Published [KOEX-07 v0.4](research/KOEX-07/README.md) as a public editorial consolidation of the working research (A–H), with German chapters, English orientation, counterarguments, source notes and research planning. Internal working and handoff files are excluded.

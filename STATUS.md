@@ -1,11 +1,11 @@
 # Editorial and evidence status
 
-**Snapshot:** 2026-11-24 · **Repository:** public on GitHub; open to review and contributions.
+**Snapshot:** 2026-12-13 · **Repository:** public on GitHub; open to review and contributions.
 
 | Component | Current state |
 | --- | --- |
 | KOEX-00–06 conceptual analysis | Present as historical research notes |
-| KOEX-07 research | v0.4 public editorial consolidation; exploratory A–H; German substantive chapters and English orientation |
+| KOEX-07 research | v0.7 public editorial consolidation; exploratory A–I, selected checked transfers; German substantive chapters and English orientation |
 | German guideline catalogue | v0.6 provisional, L-01–L-11 working statements; L-12 proposed revision |
 | German rationale/context | v0.2 provisional |
 | English materials | Summary/orientation only; full editorial translation pending |
@@ -28,6 +28,10 @@ A distinct KOEX visual identity is available as editable, self-contained SVG fil
 ## Research update — 2026-11-24
 
 [KOEX-07 v0.4](research/KOEX-07/README.md) has been published as a public editorial consolidation of the working research archive, not a byte-identical archive release. It covers the quality of coexistence, safety and autonomy, distribution and survival conflicts, dynamics, development and nonhuman epistemic access. [New bilingual discussion draft](community/topics/07_multispecies_perspectives.md) is publicly readable. Dedicated Discussions for the two additional KOEX-07 topic drafts are not confirmed; feedback remains possible through Issue #1. No new guideline, no revision of L-01–L-12, no original experiment or completed full source audit. The historical manifest remains a historical snapshot.
+
+## Research update — 2026-12-13
+
+[KOEX-07 v0.7](research/KOEX-07/README.md) incorporates the v0.5/v0.6 analyses and selected checked transfers from the internal 12 December checkpoint. Further transfer findings without original-archive review are withheld. Analytical model probes are not experimental runs. [New bilingual cooperation topic draft](community/topics/08_cooperation_and_self_interest.md) is publicly readable; dedicated threads for the three additional drafts remain unconfirmed. L-01–L-12 and their status are unchanged. No completed full source audit or new moral universality claim.
 
 ## Ongoing evidence and source review
 

@@ -20,17 +20,21 @@ Ziel ist kein Gesellschaftsentwurf, sondern ein **öffentlich kritisierbarer Bei
 
 - **Verstehen:** [Was KOEX untersucht](README.md) und [englische Einführung](README.en.md).
 - **Leitlinien lesen:** [12 vorläufige Leitlinien (Deutsch)](guidelines/KOEX_Leitlinien_DE.md), L-01 bis L-12 (**L-12 ist ein nicht abschließend beschlossener Revisionskandidat**) – immer zusammen mit [Entstehung, Begründungen und Gegenargumenten](context/KOEX_Begruendungen_und_Grenzen_DE.md).
-- **Offene Fragen untersuchen:** [Forschungsfragen Q-01–Q-18](OPEN_QUESTIONS.md) und [KOEX-00 bis KOEX-06](research/README.md).
+- **Offene Fragen untersuchen:** [Forschungsfragen Q-01–Q-18](OPEN_QUESTIONS.md) und [KOEX-00 bis KOEX-07](research/README.md).
 - **Diskutieren:** [Community-Einstieg und fünf aktive Diskussionen](community/README.md); [erste öffentliche Einladung zur Kritik – Issue #1](https://github.com/koex-open/koex-open-coexistence/issues/1).
 - **Mitentwickeln:** [Mitwirkungsanleitung](CONTRIBUTING.md) und [Governance](GOVERNANCE.md).
 
 **Diskussionen:** Die fünf Themen sind als eigenständige [GitHub-Discussions](community/README.md) eröffnet.
 
-## Aktueller Forschungsstand – KOEX-07 (v0.4)
+## Aktueller Forschungsstand – KOEX-07 (v0.7)
 
-[**Gute Koexistenz – öffentliche Forschungsfassung vom 24.11.2026**](research/KOEX-07/README.md): Qualität gemeinsamer Existenzbedingungen, Sicherheit und Selbstbestimmung, Verteilung, Ressourcen- und Existenzkonflikte sowie nichtmenschliche Erkenntniszugänge. Die drei Funktionen der Leitlinien (Orientierung, Reflexion, Perspektivvermittlung) werden als methodischer Zwischenstand untersucht, ohne die Leitlinien zu ändern.
+[**Gute Koexistenz – öffentliche Forschungsfassung vom 13.12.2026**](research/KOEX-07/README.md): Qualität gemeinsamer Existenzbedingungen, Sicherheit und Selbstbestimmung, Verteilung, Ressourcen- und Existenzkonflikte sowie nichtmenschliche Erkenntniszugänge. Die drei Funktionen der Leitlinien (Orientierung, Reflexion, Perspektivvermittlung) werden als methodischer Zwischenstand untersucht, ohne die Leitlinien zu ändern.
 
 Neuer [zweisprachiger Diskussionsentwurf: Wessen Perspektiven gelangen in Entscheidungen mächtiger Akteure?](community/topics/07_multispecies_perspectives.md). Kritik und Gegenbeispiele sind ausdrücklich willkommen. Der Entwurf ist öffentlich, ein eigener Discussion-Thread steht noch aus.
+
+**Erweiterung v0.7:** Kooperation und Eigennutzen, transindividuelle Strukturkontinuität, Motivation und bedingte Grenzen instrumenteller Rationalität. Intelligenz allein garantiert weder Rücksichtnahme noch Expansion. Neue analytische Modellproben untersuchen Erhaltung, Erkenntniszugang und Korrigierbarkeit. Noch nicht geprüfte Transferbefunde sind zurückgestellt.
+
+[Neuer zweisprachiger Diskussionsentwurf: Kann eigennützige Kooperation gute Koexistenz ermöglichen?](community/topics/08_cooperation_and_self_interest.md)
 
 ## Grundsätze
 

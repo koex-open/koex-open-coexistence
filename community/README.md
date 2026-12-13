@@ -19,13 +19,15 @@ Die fünf zweisprachigen Themen sind jetzt als GitHub-Discussions in der Kategor
 4. [Koexistenz zwischen mehreren KI-Systemen](https://github.com/koex-open/koex-open-coexistence/discussions/7) · [Themenentwurf](topics/04_multi_ai_coexistence.md) (Q-10/Q-11; L-08).
 5. [Erkenntnisgrenzen und unbegründete Gewissheit](https://github.com/koex-open/koex-open-coexistence/discussions/8) · [Themenentwurf](topics/05_epistemic_limits.md) (Q-08/Q-16; L-12-Entwurf).
 
-## Neues Thema in Vorbereitung – KOEX-07
+## Öffentliche Themenentwürfe – KOEX-07
 
 - [Was macht Koexistenz gut? Selbstbestimmung, Wohlergehen, Verteilung und Entwicklung](topics/06_good_coexistence_autonomy_and_development.md) — sieben offene Teilfragen. Der Themenentwurf ist öffentlich; eine eigene Discussion ist noch nicht eröffnet. Bis dahin können Beiträge unter [Issue #1](https://github.com/koex-open/koex-open-coexistence/issues/1) mit Bezug auf KOEX-07 eingestellt werden.
 
 - [Wessen Perspektiven gelangen in Entscheidungen mächtiger Akteure?](topics/07_multispecies_perspectives.md) — neuer zweisprachiger Diskussionsentwurf zu Existenzkonflikten, nichtmenschlichen Erkenntniszugängen und philosophischen Vergleichsperspektiven (KOEX-07.C/H). Fünf offene Teilfragen. Öffentlich lesbar, noch kein eigener Discussion-Thread; Rückmeldungen bis dahin in [Issue #1](https://github.com/koex-open/koex-open-coexistence/issues/1).
 
-**Forschungsgrundlage:** [KOEX-07 – öffentliche Forschungsfassung v0.4](../research/KOEX-07/README.md).
+- [Kann eigennützige Kooperation gute Koexistenz ermöglichen?](topics/08_cooperation_and_self_interest.md) — Kooperation, Selektion, Marktmechanismen und die bedingte Grenze instrumenteller Rationalität. Öffentlich lesbar; eigener Thread noch nicht bestätigt.
+
+**Forschungsgrundlage:** [KOEX-07 – öffentliche Forschungsfassung v0.7](../research/KOEX-07/README.md).
 
 ## Konkrete Forschungsaufgaben
 
@@ -40,4 +42,4 @@ Die fünf zweisprachigen Themen sind jetzt als GitHub-Discussions in der Kategor
 
 Bitte Argumente, empirische Befunde und Gedankenexperimente unterscheiden. Die Möglichkeit von Erleben oder eigenen Interessen bei KI wird weder vorausgesetzt noch ausgeschlossen. Siehe [Mitwirkungsregeln](../CONTRIBUTING.md), [offene Fragen](../OPEN_QUESTIONS.md) und [Begründungskontext](../context/).
 
-**Status (24.11.2026):** Die fünf ursprünglichen Themen sind als Discussions verlinkt. Zwei zusätzliche KOEX-07-Themenentwürfe sind öffentlich lesbar; ihre eigenen Discussion-Threads sind noch nicht bestätigt. Die sieben Repository-Topics sind seit dem 23.11.2026 dokumentiert.
+**Status (13.12.2026):** Die fünf ursprünglichen Themen sind als Discussions verlinkt. Drei zusätzliche KOEX-07-Themenentwürfe sind öffentlich lesbar; ihre eigenen Discussion-Threads sind noch nicht bestätigt. Die sieben Repository-Topics sind seit dem 23.11.2026 dokumentiert.

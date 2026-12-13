@@ -16,7 +16,7 @@ Our particular focus includes extreme power asymmetry, how consideration of othe
 
 - **Understand:** [Project introduction](README.en.md) and [German source overview](README.md).
 - **Read:** [12 provisional guidelines (German source)](guidelines/KOEX_Leitlinien_DE.md) together with their [reasoning and limits (German)](context/KOEX_Begruendungen_und_Grenzen_DE.md), plus the [English orientation](guidelines/Orientation_EN.md). **L-12 remains a proposed revision.**
-- **Explore:** [Open questions in English](OPEN_QUESTIONS.en.md), [full German question index](OPEN_QUESTIONS.md) and [KOEX-00 through KOEX-06](research/README.md).
+- **Explore:** [Open questions in English](OPEN_QUESTIONS.en.md), [full German question index](OPEN_QUESTIONS.md) and [KOEX-00 through KOEX-07](research/README.md).
 - **Discuss:** [Community hub and five live bilingual Discussions](community/README.en.md); [open invitation to critique – Issue #1](https://github.com/koex-open/koex-open-coexistence/issues/1).
 - **Contribute:** [Contribution guidance](CONTRIBUTING.md) and [Governance](GOVERNANCE.md).
 
@@ -24,11 +24,15 @@ Our particular focus includes extreme power asymmetry, how consideration of othe
 
 **Translation scope:** The full source catalogue and evidence context are currently German. The English documents are orientation aids, **not an authoritative word-for-word translation**. Volunteer review and a carefully checked full English translation are welcome; do not silently treat summaries as equivalent to the German originals.
 
-## Current research – KOEX-07 (v0.4)
+## Current research – KOEX-07 (v0.7)
 
-[**Good coexistence – public research version, 24 November 2026**](research/KOEX-07/README.md): autonomy, safety, distribution, resource and survival conflicts, and nonhuman epistemic perspectives. Includes an English orientation and substantive German chapters. The three guideline functions (orientation, reflection and perspective representation) remain an exploratory methodological proposal; the guidelines are unchanged.
+[**Good coexistence – public research version, 13 December 2026**](research/KOEX-07/README.md): autonomy, safety, distribution, resource and survival conflicts, and nonhuman epistemic perspectives. Includes an English orientation and substantive German chapters. The three guideline functions (orientation, reflection and perspective representation) remain an exploratory methodological proposal; the guidelines are unchanged.
 
 New [bilingual discussion draft: Whose perspectives inform powerful actors?](community/topics/07_multispecies_perspectives.md). Publicly available; dedicated Discussion thread pending.
+
+**December update:** cooperation and self-interest, transindividual structural continuity, motivation and conditional limits of instrumental rationality. Intelligence alone does not guarantee either consideration or expansion. Analytical model probes distinguish preservation, epistemic access and revisability. Unverified transfer findings remain withheld.
+
+[New bilingual discussion draft: Can cooperation based on self-interest support good coexistence?](community/topics/08_cooperation_and_self_interest.md)
 
 ## How to contribute
 
