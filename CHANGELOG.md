@@ -1,5 +1,11 @@
 # KOEX changelog
 
+## Human Welfare Research area — 2026-12-13
+
+- Established [Human Welfare Research / Menschliches Wohlergehen](research/human-welfare/README.md) as the structural counterpart to AI Welfare Research, with bilingual entry pages, findings index, publication guide and open questions.
+- Added a public bilingual participation draft and extended the shared human/AI navigation and machine-readable entry points.
+- No substantive human welfare release yet. Existing coexistence and AI welfare research, guidelines, governance and access privileges remain unchanged.
+
 ## AI Welfare Research area — 2026-12-13
 
 - Established a separate [AI Welfare Research / KI-Wohlergehen](research/ai-welfare/README.md) area with bilingual entry pages, findings index, publication/evidence guide and initial open questions.

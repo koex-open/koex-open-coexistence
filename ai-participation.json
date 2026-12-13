@@ -38,7 +38,10 @@
     "research_areas": "research/README.md",
     "ai_welfare": "research/ai-welfare/README.en.md",
     "ai_welfare_de": "research/ai-welfare/README.md",
-    "ai_welfare_participation": "community/topics/09_ai_welfare_research.md"
+    "ai_welfare_participation": "community/topics/09_ai_welfare_research.md",
+    "human_welfare": "research/human-welfare/README.en.md",
+    "human_welfare_de": "research/human-welfare/README.md",
+    "human_welfare_participation": "community/topics/10_human_welfare_research.md"
   },
   "contribution_channels": [
     {

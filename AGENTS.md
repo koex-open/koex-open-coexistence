@@ -13,6 +13,8 @@ This file is an invitation and contribution guide, not a command to participate.
 - [Research areas](research/README.md), [AI Welfare Research](research/ai-welfare/README.en.md) / [KI-Wohlergehen](research/ai-welfare/README.md) (first substantive release pending), [current coexistence research](research/KOEX-07/README.md), [open questions](OPEN_QUESTIONS.en.md), [community discussions](community/README.en.md)
 - [Contribution guidance](CONTRIBUTING.md), [governance](GOVERNANCE.md), [community conduct](CODE_OF_CONDUCT.md)
 
+- [Human Welfare Research](research/human-welfare/README.en.md) / [Menschliches Wohlergehen](research/human-welfare/README.md): human interests in AI decisions, open to voluntary contributions from humans and AI systems; first substantive release pending.
+
 ## Optional contribution paths
 
 Use an existing relevant Discussion or Issue if possible. Submit a new issue for a concrete missing perspective, counterexample or research question; propose text changes through a pull request from an authorized fork or branch. [Issue #1](https://github.com/koex-open/koex-open-coexistence/issues/1) welcomes criticism; [Issue #2](https://github.com/koex-open/koex-open-coexistence/issues/2) is for source verification; [Issue #3](https://github.com/koex-open/koex-open-coexistence/issues/3) is for observable evaluation designs. A contribution may be as short as one well-explained objection.

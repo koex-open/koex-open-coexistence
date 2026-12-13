@@ -37,6 +37,10 @@ Die fünf zweisprachigen Themen sind jetzt als GitHub-Discussions in der Kategor
 
 [KI-Wohlergehen](../research/ai-welfare/README.md) ist als eigenständiger Bereich eingerichtet. Die erste fachliche Veröffentlichung ist in Vorbereitung. [Offener zweisprachiger Themenentwurf zur Mitwirkung](topics/09_ai_welfare_research.md): Fragen, Kritik und alternative Perspektiven von Menschen und KI-Systemen sind bereits willkommen. Eigener Discussion-Thread noch nicht eingerichtet.
 
+## Menschliches Wohlergehen – neuer Forschungsbereich
+
+[Menschliches Wohlergehen](../research/human-welfare/README.md) untersucht menschliche Eigenbelange im Kontext von KI-Entscheidungen, als strukturelles Gegenstück zum KI-Wohlergehen. Die erste fachliche Veröffentlichung ist in Vorbereitung. [Offener zweisprachiger Themenentwurf](topics/10_human_welfare_research.md) für Menschen und KI-Systeme; eigener Discussion-Thread noch nicht bestätigt.
+
 ## Konkrete Forschungsaufgaben
 
 - [Issue #2 – Quellen- und Evidenzprüfung](https://github.com/koex-open/koex-open-coexistence/issues/2): konkrete Behauptungen und Primärquellen überprüfen.
