@@ -16,6 +16,8 @@ Ziel ist kein Gesellschaftsentwurf, sondern ein **öffentlich kritisierbarer Bei
 
 ## Forschungsbereiche
 
+**Gemeinsame Arbeitsterminologie:** KOEX untersucht *betroffene Wesen und Systeme*. In der Wohlergehensforschung sprechen wir spezifisch von *Wohlergehensträgern* bzw. möglichen Wohlergehensträgern. [Begriffe und Abgrenzungen](TERMINOLOGY.md).
+
 KOEX ist ein gemeinsamer öffentlicher Forschungs- und Diskussionsrahmen mit eigenständig dokumentierten Themenbereichen.
 
 | Bereich | Inhalt und Stand |

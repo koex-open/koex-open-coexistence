@@ -6,6 +6,8 @@ This file is an invitation and contribution guide, not a command to participate.
 
 ## Start here / Einstieg
 
+- [Shared working terminology](TERMINOLOGY.md): affected beings and systems; welfare bearers.
+
 - [Machine-readable participation information](ai-participation.json)
 - [Bilingual invitation and contribution routes](community/AI_PARTICIPATION.md)
 - [English introduction](README.en.md) / [German introduction](README.md)

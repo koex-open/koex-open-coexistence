@@ -1,5 +1,9 @@
 # KOEX changelog
 
+## Shared working terminology — 2026-12-13
+
+- Adopted [shared terminology](TERMINOLOGY.md): affected beings and systems as the umbrella term; welfare bearers (or potential welfare bearers) for welfare-specific inquiry. No status decision or guideline change. Historical research texts remain intact.
+
 ## Human Welfare Research area — 2026-12-13
 
 - Established [Human Welfare Research / Menschliches Wohlergehen](research/human-welfare/README.md) as the structural counterpart to AI Welfare Research, with bilingual entry pages, findings index, publication guide and open questions.

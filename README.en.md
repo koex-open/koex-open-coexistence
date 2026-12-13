@@ -12,6 +12,8 @@ Our particular focus includes extreme power asymmetry, how consideration of othe
 
 ## Research areas
 
+**Shared working terminology:** KOEX investigates *affected beings and systems*. Welfare research specifically addresses *welfare bearers* or potential welfare bearers. [Terminology and distinctions](TERMINOLOGY.md).
+
 KOEX provides a shared public research and discussion framework with distinct subject areas.
 
 | Area | Scope and status |

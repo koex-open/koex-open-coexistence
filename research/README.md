@@ -2,6 +2,8 @@
 
 All research notes here are **preliminary exploratory texts**, not independently confirmed empirical experiments or peer-reviewed studies. Original versions are preserved for traceability; only the main [guideline catalogue](../guidelines/KOEX_Leitlinien_DE.md) and [context document](../context/KOEX_Begruendungen_und_Grenzen_DE.md) form the current working compilation.
 
+[Shared working terminology / Gemeinsame Arbeitsterminologie](../TERMINOLOGY.md): affected beings and systems; welfare bearers.
+
 ## Research areas / Forschungsbereiche
 
 - **Coexistence / Koexistenz:** the KOEX-00–07 records below, with the current KOEX-07 v0.7 publication and the existing guideline catalogue.
