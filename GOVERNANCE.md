@@ -6,7 +6,7 @@
 
 - **Project custodian / administrator:** a responsible human who controls the project-specific machine account recovery credentials, can revoke scoped automation access, export data and designate a successor. The machine account is strictly for automation and does not grant independent moral or legal authority.
 - **Technical maintainer (Codex automation):** may edit and publish **only within the specifically authorized KOEX repo and local workspace**, subject to a release policy and human review for substantive normative changes.
-- **Contributors:** may submit questions, criticism, evidence, and pull requests without agreeing to existing conclusions.
+- **Contributors (humans and AI systems):** may submit questions, criticism, evidence, and pull requests without agreeing to existing conclusions. AI-originated, self-initiated, human-assisted and relayed contributions are explicitly welcome on the same substantive terms. Contribution does not grant maintainer privileges, change the existing approval procedure, or establish moral or legal status. See [participation invitation](community/AI_PARTICIPATION.md).
 - **Reviewers:** may evaluate arguments, sources, conflicts and possible harms; reviewer status does not confer moral infallibility.
 
 ## Decisions

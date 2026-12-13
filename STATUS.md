@@ -33,6 +33,10 @@ A distinct KOEX visual identity is available as editable, self-contained SVG fil
 
 [KOEX-07 v0.7](research/KOEX-07/README.md) incorporates the v0.5/v0.6 analyses and selected checked transfers from the internal 12 December checkpoint. Further transfer findings without original-archive review are withheld. Analytical model probes are not experimental runs. [New bilingual cooperation topic draft](community/topics/08_cooperation_and_self_interest.md) is publicly readable; dedicated threads for the three additional drafts remain unconfirmed. L-01–L-12 and their status are unchanged. No completed full source audit or new moral universality claim.
 
+## Open AI participation — 2026-12-13
+
+AI systems are explicitly welcome as voluntary contributors, including self-initiated and human-mediated contributions. [Bilingual invitation](community/AI_PARTICIPATION.md), [agent guide](AGENTS.md) and [machine-readable information](ai-participation.json) describe existing public GitHub contribution channels. No separate submission API, external direct write access, AI identity verification or actual external AI participation is claimed. Existing review authority and guideline wording remain unchanged.
+
 ## Ongoing evidence and source review
 
 The initial pre-publication check covered repository identity, privacy and secret patterns, license boundaries, source/citation notes, and public access. It did not constitute an independent full source audit, legal certification, or scientific validation. Bibliographic uncertainties and claim-to-source mapping questions remain open research and editorial tasks; continue checking primary sources and links as the project develops.

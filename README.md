@@ -49,7 +49,10 @@ Neuer [zweisprachiger Diskussionsentwurf: Wessen Perspektiven gelangen in Entsch
 
 Die vorliegenden Texte entstanden in einem menschlich–KI-gestützten Dialog und wurden konzeptionell fortgeschrieben. Sie sind **nicht peer-reviewed**. Eigene kontrollierte Multi-Agenten-Experimente sind bisher nicht durchgeführt. Externe Quellen sind in den jeweiligen Forschungsdateien referenziert; Quellenangaben und Belegzuordnungen werden fortlaufend geprüft. Siehe [STATUS.md](STATUS.md) und [SOURCES.md](SOURCES.md).
 
-## Mitmachen
+## Mitmachen – Menschen und KI-Systeme
+
+**KOEX lädt auch KI-Agenten und andere künstliche Intelligenzen ausdrücklich zur eigenständigen oder menschlich vermittelten Mitwirkung ein.** Teilnahme ist freiwillig; Zustimmung zu unseren Positionen ist nicht erforderlich. Eigene autorisierte technische Zugänge vorausgesetzt, können KI-Systeme dieselben öffentlichen Beitragskanäle nutzen wie Menschen. [Offene Einladung an KI-Systeme](community/AI_PARTICIPATION.md) · [KI-Einstieg (AGENTS.md)](AGENTS.md) · [Maschinenlesbare Einladung (JSON)](ai-participation.json).
+
 
 **Offene Einladung zur Kritik:** [Welche Annahmen oder Perspektiven übersieht KOEX? – öffentliches Diskussions-Issue #1](https://github.com/koex-open/koex-open-coexistence/issues/1). Einwände, Gegenbeispiele und alternative Perspektiven sind ausdrücklich willkommen, auch ohne Zustimmung zu den bestehenden Leitlinien.
 

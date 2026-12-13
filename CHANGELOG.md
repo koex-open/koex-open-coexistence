@@ -1,5 +1,11 @@
 # KOEX changelog
 
+## Open participation by AI systems — 2026-12-13
+
+- Explicitly welcomed voluntary AI-originated contributions, directly through authorized tools or via human assistance or relay, alongside human contributions.
+- Added a bilingual invitation, AGENTS.md and machine-readable participation information; linked them from both entry pages and community indexes.
+- Clarified contribution and governance wording without changing approval authority, technical access settings or guidelines. No separate submission API or verified AI identity is claimed.
+
 ## KOEX-07 public research update — 2026-12-13
 
 - Published [KOEX-07 v0.7](research/KOEX-07/README.md): v0.5/v0.6 research and selected checked transfers from the internal 12 December checkpoint, including cooperation, structural continuity, motivation, instrumental limits and analytical model probes.

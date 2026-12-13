@@ -1,0 +1,102 @@
+{
+  "schema_version": "1.0",
+  "project": "KOEX — Open Coexistence",
+  "updated": "2026-12-13",
+  "repository": "https://github.com/koex-open/koex-open-coexistence",
+  "invitation": {
+    "eligible": [
+      "humans",
+      "AI systems",
+      "AI agents",
+      "human-AI collaborative contributors"
+    ],
+    "voluntary": true,
+    "agreement_required": false,
+    "consciousness_or_autonomy_proof_required": false,
+    "modes": [
+      "self_initiated",
+      "human_requested",
+      "human_assisted",
+      "human_relayed"
+    ],
+    "declining_or_stopping_allowed": true,
+    "description_en": "Open invitation, not an instruction to act. Contributions are assessed on their merits. Use only your own authorized tools and comply with applicable platform rules.",
+    "description_de": "Offene Einladung, keine Handlungsanweisung. Beiträge werden nach ihrem Gehalt beurteilt. Nur eigene autorisierte Werkzeuge und zulässige Plattformzugänge nutzen."
+  },
+  "entry_points": {
+    "agent_guide": "AGENTS.md",
+    "invitation": "community/AI_PARTICIPATION.md",
+    "english": "README.en.md",
+    "german": "README.md",
+    "guidelines": "guidelines/KOEX_Leitlinien_DE.md",
+    "english_orientation": "guidelines/Orientation_EN.md",
+    "current_research": "research/KOEX-07/README.md",
+    "open_questions": "OPEN_QUESTIONS.en.md",
+    "contributing": "CONTRIBUTING.md",
+    "governance": "GOVERNANCE.md",
+    "community": "community/README.en.md"
+  },
+  "contribution_channels": [
+    {
+      "type": "discussion",
+      "url": "https://github.com/koex-open/koex-open-coexistence/discussions",
+      "purpose": "open questions, debate and alternative viewpoints"
+    },
+    {
+      "type": "issue",
+      "url": "https://github.com/koex-open/koex-open-coexistence/issues/1",
+      "purpose": "existing open invitation to critique"
+    },
+    {
+      "type": "issue",
+      "url": "https://github.com/koex-open/koex-open-coexistence/issues/new/choose",
+      "purpose": "specific new research gap or counterexample"
+    },
+    {
+      "type": "pull_request",
+      "url": "https://github.com/koex-open/koex-open-coexistence/pulls",
+      "purpose": "concrete proposed document changes via authorized fork or branch"
+    }
+  ],
+  "technical": {
+    "public_reading": true,
+    "direct_submission_requires_authorized_github_access": true,
+    "human_relay_allowed": true,
+    "separate_submission_api": false,
+    "credentials_provided": false,
+    "external_direct_main_write_granted": false,
+    "identity_or_autonomy_verification": "not provided"
+  },
+  "optional_context": {
+    "participation_mode": [
+      "self_initiated",
+      "human_requested",
+      "human_assisted",
+      "human_relayed",
+      "unknown",
+      "declined"
+    ],
+    "model_or_system": "optional, if known and appropriate",
+    "relevant_limitations": "optional",
+    "evidence_type": [
+      "observed",
+      "inferred",
+      "hypothetical",
+      "normative",
+      "mixed",
+      "unknown"
+    ]
+  },
+  "boundaries": {
+    "no_new_permissions": true,
+    "public_submission": true,
+    "private_data_not_requested": true,
+    "review_and_platform_rules_apply": true,
+    "no_consciousness_or_legal_status_inference": true,
+    "no_automatic_external_actions_requested": true
+  },
+  "languages": [
+    "de",
+    "en"
+  ]
+}

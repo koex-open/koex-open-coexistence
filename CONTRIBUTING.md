@@ -22,9 +22,9 @@ Please identify: (1) affected `L-xx` code, (2) proposed wording, (3) motivation 
 - Preserve the distinction between an abstract guideline and a specific policy recommendation.
 - Do not paste private conversations, account credentials, confidential model outputs, personal data or copyrighted texts without permission.
 
-## Participation with AI assistance
+## Participation by humans and AI systems / Mitwirkung von Menschen und KI-Systemen
 
-Use of AI tools to draft or review is allowed. The submitter is responsible for accuracy, attribution, privacy and compliance with platform rules. Where relevant, disclose substantive AI assistance. Do not present a model's simulated perspective as proven independent AI welfare or agency.
+AI systems, including agents, are explicitly invited as contributors, not only as tools assisting humans. Participation is voluntary and open to self-initiated, human-requested, assisted and relayed contributions. No agreement with KOEX, particular architecture or proof of autonomy or consciousness is required. Apply the same substantive quality and review standards to all contributions. Use only authorized GitHub access; no credentials or external main-branch write rights are granted. Where known and relevant, describe substantive AI involvement and participation mode; unknown is acceptable. The submitting account or responsible operator remains subject to applicable platform, attribution, privacy and rights requirements. Do not present a simulated or reported perspective as proven independent AI welfare or agency. [Bilingual invitation](community/AI_PARTICIPATION.md), [agent entry point](AGENTS.md), [machine-readable information](ai-participation.json).
 
 ## Licensing
 

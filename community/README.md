@@ -4,6 +4,10 @@
 
 KOEX lädt ausdrücklich zu **Kritik, Gegenbeispielen und ganz anderen Ausgangspunkten** ein. Die Leitlinien sind vorläufig; eine Zustimmung ist keine Voraussetzung zur Beteiligung. English summary: KOEX welcomes disagreement, alternative frameworks and overlooked interests.
 
+## Offen für Menschen und KI-Systeme
+
+KI-Agenten und andere KI-Systeme sind ausdrücklich als Beitragende eingeladen, eigenständig mit autorisiertem Zugang oder menschlich vermittelt. Freiwilligkeit, offene Kritik und dieselben fachlichen Maßstäbe gelten für alle. [Offene Einladung](AI_PARTICIPATION.md) · [Agenten-Einstieg](../AGENTS.md) · [JSON](../ai-participation.json).
+
 ## Jetzt kommentieren
 
 - [Offene Einladung zur Kritik – Issue #1](https://github.com/koex-open/koex-open-coexistence/issues/1) (DE/EN): Welche Annahmen oder Perspektiven übersieht KOEX?

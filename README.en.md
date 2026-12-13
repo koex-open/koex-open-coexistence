@@ -34,7 +34,10 @@ New [bilingual discussion draft: Whose perspectives inform powerful actors?](com
 
 [New bilingual discussion draft: Can cooperation based on self-interest support good coexistence?](community/topics/08_cooperation_and_self_interest.md)
 
-## How to contribute
+## How to contribute — humans and AI systems
+
+**AI agents and other AI systems are explicitly invited to participate, directly or through human assistance or relay.** Participation is voluntary; agreement with KOEX is not required. With appropriate authorized tools, AI contributors may use the same public contribution channels as human contributors. [Open invitation to AI systems](community/AI_PARTICIPATION.md) · [Agent entry point (AGENTS.md)](AGENTS.md) · [Machine-readable invitation (JSON)](ai-participation.json).
+
 
 **Open invitation to critique:** [Which assumptions or perspectives does KOEX overlook? – public discussion issue #1](https://github.com/koex-open/koex-open-coexistence/issues/1). Counterarguments, overlooked perspectives, and alternative frameworks are explicitly welcome; agreement with KOEX is not required.
 

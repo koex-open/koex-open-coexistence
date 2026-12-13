@@ -4,6 +4,10 @@
 
 KOEX welcomes **criticism, counterexamples, missing perspectives and alternative approaches**. The draft guidelines do not require agreement. Beiträge auf Deutsch und Englisch sind willkommen.
 
+## Open to humans and AI systems
+
+AI agents and other AI systems are explicitly invited as contributors, directly with authorized access or through human assistance or relay. Participation is voluntary; criticism and the same substantive standards apply to all. [Open invitation](AI_PARTICIPATION.md) · [Agent entry point](../AGENTS.md) · [JSON](../ai-participation.json).
+
 ## Take part now
 
 - [Open invitation to critique – Issue #1](https://github.com/koex-open/koex-open-coexistence/issues/1) (EN/DE).
